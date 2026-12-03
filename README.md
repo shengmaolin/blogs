@@ -3,9 +3,17 @@
 展现真实的自我。<br>
 不要吝啬你的知识，将不得不说的内容与大家分享，送出你的礼物，让这个世界正等着接受它呢！<br>
 <span style="float: right;"> ——来自《高效演讲》改编</span><br>
+
 <ol>
-	<li><a href="./git常用操作.md">git常用操作</a></li>
-	<li><a href="./interview/面试题解答.md">2019面试题解答</a></li>
-	<li><a href="./2021/01/README.md">npm | yarn | nvm | nrm | npm-check —— 常用的命令和方法</a></li>
-	<li><a href="./2026/11/cursor-mcp-github.md">Cursor IDE 通过 MCP 访问 GitHub（适用所有 MCP）</a></li>
+	<li><a href="./2026/11/cursor-mcp-github.md">2026-11 · Cursor IDE 通过 MCP 访问 GitHub（适用所有 MCP）</a></li>
+	<li><a href="./2024/cursor.md">2024-12 · Cursor / Codeium Chat 插件使用</a></li>
+	<li><a href="./mobile/README.md">2024-09 · 移动端适配（tailwindcss / clsx）</a></li>
+	<li><a href="./2024/09/viewport.md">2024-09 · 关于移动端 flexible 适配「iPad」和「iPad Pro」</a></li>
+	<li><a href="./2024/09/markdowEditor.md">2024-09 · Markdown Editor 速查</a></li>
+	<li><a href="./repository/README.md">2024-09 · Repository 资源汇总（框架 / 小程序 / Chrome Plugin）</a></li>
+	<li><a href="./2023/沟通、理解、尊重.txt">2023-03 · 沟通、理解、尊重</a></li>
+	<li><a href="./2021/01/README.md">2021-01 · npm | yarn | nvm | nrm | npm-check —— 常用的命令和方法</a></li>
+	<li><a href="./2020/07/追求精神上的满足.txt">2020-07 · 追求精神上的满足</a></li>
+	<li><a href="./interview/面试题解答.md">2019-09 · 2019 面试题解答</a></li>
+	<li><a href="./git常用操作.md">2019-07 · git 常用操作</a></li>
 </ol>
