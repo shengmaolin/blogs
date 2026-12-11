@@ -94,7 +94,7 @@ $ npm i -g nrm // 本地全局安装
 $ nrm ls // 输出可选源
 $ nrm current // 查看当前使用源
 ```
-<img src="../../files/images/5229BC73-A530-4D2E-96C1-1A3D7F5D64C3.png" width="50%"/>
+<img src="./nrm-ls.png" width="50%"/>
 
 * 切换源
 ```
