@@ -21,8 +21,9 @@
 	<li><a href="./2020/01/webpack4.pdf">2020-01 · Webpack 4</a></li>
 	<li><a href="./2020/01/get-weixin-code-replace.html">2020-01 · 微信登录</a></li>
 	<li><a href="./2019/09/面试题解答.md">2019-09 · 2019 面试题解答</a></li>
-	<li><a href="./git常用操作.md">2019-07 · git 常用操作</a></li>
+	<li><a href="./2019/07/git常用操作.md">2019-07 · git 常用操作</a></li>
 	<li><a href="./2018/10/untitled.html">2018-10 · 网页分页打印</a></li>
 	<li><a href="./2018/08/node-http-json.js">2018-08 · Node HTTP JSON 服务</a></li>
+	<li><a href="./2018/05/variables-mixins.less">2018-05 · Less 变量与 Mixins</a></li>
 	<li><a href="./2018/04/前端面试题目.md">2018-04 · 前端面试题目</a> · <a href="./2018/04/前端面试题目-解答.md">解答</a></li>
 </ol>
