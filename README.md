@@ -11,7 +11,8 @@
 	<li><a href="./2024/09/viewport.md">2024-09 · 关于移动端 flexible 适配「iPad」和「iPad Pro」</a></li>
 	<li><a href="./2024/09/markdowEditor.md">2024-09 · Markdown Editor 速查</a></li>
 	<li><a href="./2024/09/repository.md">2024-09 · Repository 资源汇总（框架 / 小程序 / Chrome Plugin）</a></li>
-	<li><a href="./2023/沟通、理解、尊重.md">2023-03 · 沟通、理解、尊重</a></li>
+	<li><a href="./2023/03/沟通、理解、尊重.md">2023-03 · 沟通、理解、尊重</a></li>
+	<li><a href="./2021/12/循环接口请求demo.html">2021-12 · 循环接口请求 Demo</a></li>
 	<li><a href="./2021/01/README.md">2021-01 · npm | yarn | nvm | nrm | npm-check —— 常用的命令和方法</a></li>
 	<li><a href="./2020/12/websocket_demo.html">2020-12 · WebSocket Demo</a></li>
 	<li><a href="./2020/09/chatui-theme.css">2020-09 · ChatUI 主题</a></li>
