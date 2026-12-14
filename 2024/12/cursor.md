@@ -1,4 +1,4 @@
-#cursor
+# cursor
 
 ### 插件 codeium chat 
 - 扩展里搜索 Codeium
