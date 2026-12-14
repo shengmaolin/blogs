@@ -13,7 +13,7 @@
 	<li><a href="./2024/09/repository.md">2024-09 · Repository 资源汇总（框架 / 小程序 / Chrome Plugin）</a></li>
 	<li><a href="./2023/沟通、理解、尊重.md">2023-03 · 沟通、理解、尊重</a></li>
 	<li><a href="./2021/01/README.md">2021-01 · npm | yarn | nvm | nrm | npm-check —— 常用的命令和方法</a></li>
-	<li><a href="./2020/07/追求精神上的满足.txt">2020-07 · 追求精神上的满足</a></li>
+	<li><a href="./2020/07/追求精神上的满足.md">2020-07 · 追求精神上的满足</a></li>
 	<li><a href="./2019/09/面试题解答.md">2019-09 · 2019 面试题解答</a></li>
 	<li><a href="./git常用操作.md">2019-07 · git 常用操作</a></li>
 	<li><a href="./2018/10/untitled.html">2018-10 · 网页分页打印</a></li>
