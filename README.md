@@ -7,6 +7,7 @@
 > **——来自《高效演讲》改编**
 
 <ol>
+	<li><a href="./2026/12/tools_pixabay.md">2026-12 · 实用工具 · pixabay</a></li>
 	<li><a href="./2026/12/tools_caniuse.md">2026-12 · 实用工具 · caniuse</a></li>
 	<li><a href="./2026/12/tools_image-compress.md">2026-12 · 实用工具 · 图片在线压缩</a></li>
 	<li><a href="./2026/11/cursor-mcp-github.md">2026-11 · Cursor IDE 通过 MCP 访问 GitHub（适用所有 MCP）</a></li>
