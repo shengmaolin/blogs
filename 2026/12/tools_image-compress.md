@@ -4,8 +4,8 @@
 
 ## 在线压缩
 
-- [TinyPNG](https://tinypng.com/) · [中国🇨🇳](https://tinypng.com/zh) — 专注有损压缩，体积下降明显、画质损失通常可接受；支持 AVIF / JPEG XL / WebP / PNG / JPEG / SVG 等（以站点当前能力为准）
-- [ILoveIMG](https://www.iloveimg.com/) · [中国🇨🇳](https://www.iloveimg.com/zh-cn) — 压缩之外还有裁剪、转换、加水印等一整套图片工具，适合顺手做多步处理；压缩支持 JPG / PNG / SVG / GIF
+- [TinyPNG](https://tinypng.com/) · [🇨🇳中国](https://tinypng.com/zh) — 专注有损压缩，体积下降明显、画质损失通常可接受；支持 AVIF / JPEG XL / WebP / PNG / JPEG / SVG 等（以站点当前能力为准）
+- [ILoveIMG](https://www.iloveimg.com/) · [🇨🇳中国](https://www.iloveimg.com/zh-cn) — 压缩之外还有裁剪、转换、加水印等一整套图片工具，适合顺手做多步处理；压缩支持 JPG / PNG / SVG / GIF
 
 ## 怎么选
 

@@ -7,7 +7,8 @@
 > **——来自《高效演讲》改编**
 
 <ol>
-	<li><a href="./2026/12/实用工具-图片在线压缩.md">2026-12 · 实用工具 · 图片在线压缩</a></li>
+	<li><a href="./2026/12/tools_caniuse.md">2026-12 · 实用工具 · caniuse</a></li>
+	<li><a href="./2026/12/tools_image-compress.md">2026-12 · 实用工具 · 图片在线压缩</a></li>
 	<li><a href="./2026/11/cursor-mcp-github.md">2026-11 · Cursor IDE 通过 MCP 访问 GitHub（适用所有 MCP）</a></li>
 	<li><a href="./2024/12/cursor.md">2024-12 · Cursor / Codeium Chat 插件使用</a></li>
 	<li><a href="./2024/09/mobile.md">2024-09 · 移动端适配（tailwindcss / clsx）</a></li>
