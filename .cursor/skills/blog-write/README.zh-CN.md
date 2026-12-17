@@ -16,6 +16,7 @@
 - 随笔 / 思考：立意短文、对照表、观点梳理
 - 资源汇总：按主题分组的链接 / 清单
 - 「实用工具」系列短文（文件名需 `tools_` 前缀）
+- 「Cursor」系列短文（文件名需 `cursor_` 前缀）
 - 给文章补配图、换图，或落盘时自动压缩 / 查询未压缩清单
 - 移动 / 改名文章后，一并改路径并同步根目录索引
 
@@ -30,7 +31,7 @@
 | 你怎么说 | 落盘 | 索引里长这样 |
 |----------|------|----------------|
 | 写一篇 npm 和 npx 的差别 | [`2026/12/npm-npx.md`](../../../2026/12/npm-npx.md) | `2026-12 · npm 与 npx：差别与常用场景` |
-| 记一下 Cursor 图片压缩 MCP | [`2026/12/cursor-mcp-image-compress.md`](../../../2026/12/cursor-mcp-image-compress.md) | `2026-12 · Cursor MCP 实战：图片压缩——…` |
+| 记一下 Cursor 图片压缩 MCP | [`2026/12/cursor_mcp-image-compress.md`](../../../2026/12/cursor_mcp-image-compress.md) | `2026-12 · Cursor MCP 实战：图片压缩——…` |
 | 实用工具：caniuse | [`2026/12/tools_caniuse.md`](../../../2026/12/tools_caniuse.md) | `2026-12 · 实用工具 · caniuse` |
 
 有配图时还会：压进 `assets/` → 更新 `state/image-compress-manifest.json` → 再按 blog-readme 插进根目录 README 的 `<ol>` 顶部。
@@ -75,6 +76,7 @@ blog-write/
 - 路径：`YYYY/MM/文件名.md`（`MM` 两位）
 - 文件名：**英文**小写 + 短横线（如 `npm-npx.md`）；正文标题可用中文
 - 「实用工具」系列：必须以 `tools_` 开头（如 `tools_caniuse.md`）
+- 「Cursor」系列：必须以 `cursor_` 开头（如 `cursor_mcp-image-compress.md`）
 - 配图相对路径：`./assets/xxx.jpg`
 - 参考文献：有出处时用文末 `## 参考文献`；官网 / 安装页放「站点」，勿混放
 

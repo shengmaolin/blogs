@@ -16,6 +16,7 @@ Step-by-step Agent instructions live in [SKILL.md](SKILL.md). This file only doc
 - Essays / reflections: short takes, comparison tables, opinion sketches
 - Resource roundups: themed link lists / inventories
 - “Practical tools” short posts (filename must use the `tools_` prefix)
+- “Cursor” series short posts (filename must use the `cursor_` prefix)
 - Add or replace article images; compress on save, or list uncompressed assets
 - After move / rename, update paths and sync the root README index
 
@@ -30,7 +31,7 @@ Ask the Agent in one line; after a run the repo looks roughly like this:
 | You say | Saved as | Index line |
 |---------|----------|------------|
 | Write about npm vs npx | [`2026/12/npm-npx.md`](../../../2026/12/npm-npx.md) | `2026-12 · npm 与 npx：差别与常用场景` |
-| Note Cursor image-compress MCP | [`2026/12/cursor-mcp-image-compress.md`](../../../2026/12/cursor-mcp-image-compress.md) | `2026-12 · Cursor MCP 实战：图片压缩——…` |
+| Note Cursor image-compress MCP | [`2026/12/cursor_mcp-image-compress.md`](../../../2026/12/cursor_mcp-image-compress.md) | `2026-12 · Cursor MCP 实战：图片压缩——…` |
 | Practical tools: caniuse | [`2026/12/tools_caniuse.md`](../../../2026/12/tools_caniuse.md) | `2026-12 · 实用工具 · caniuse` |
 
 With images it also: compresses into `assets/` → updates `state/image-compress-manifest.json` → inserts into the root README `<ol>` (via blog-readme rules).
@@ -75,6 +76,7 @@ blog-write/
 - Path: `YYYY/MM/filename.md` (`MM` zero-padded)
 - Filename: **English** lowercase + hyphens (e.g. `npm-npx.md`); body title may be Chinese
 - “Practical tools” series: must start with `tools_` (e.g. `tools_caniuse.md`)
+- “Cursor” series: must start with `cursor_` (e.g. `cursor_mcp-image-compress.md`)
 - Image links: `./assets/xxx.jpg`
 - References: when citing external write-ups, put them in a final `## 参考文献` section; keep official/install links under “站点”
 

@@ -50,8 +50,10 @@ description: >-
 
 - 路径：`YYYY/MM/文件名.md`（`MM` 两位）
 - 文件名：**必须英文**（小写；主题词用短横线，如 `image-compress`）；简短、与主题相关；正文标题可用中文
-- 栏目前缀：「实用工具」系列必须以 `tools_` 开头，如 `tools_caniuse.md`、`tools_image-compress.md`（`tools_` 为栏目标记，其后接主题）
-- 文首 `# 标题` 与 README 展示标题语义一致（实用工具文 README 文案为 `YYYY-MM · 实用工具 · …`）
+- 栏目前缀：
+  - 「实用工具」系列必须以 `tools_` 开头，如 `tools_caniuse.md`、`tools_image-compress.md`（`tools_` 为栏目标记，其后接主题）
+  - 「Cursor」系列必须以 `cursor_` 开头，如 `cursor_mcp-image-compress.md`、`cursor_mcp-github.md`（`cursor_` 为栏目标记，其后接主题；勿写成 `cursor-`）
+- 文首 `# 标题` 与 README 展示标题语义一致（实用工具文：`YYYY-MM · 实用工具 · …`；Cursor 文：`YYYY-MM · Cursor …`）
 - 配图：相对路径，如 `./assets/xxx.jpg`；目录与文章同级 `YYYY/MM/assets/`；资源文件名同样用英文
 - 改写已有文章：默认原地更新；移动/改名后必须立刻改 README 的 `href` 与 `YYYY-MM`
 
@@ -87,6 +89,7 @@ description: >-
 - 把文章写在仓库根或非 `YYYY/MM/` 路径
 - **新文使用中文或非 ASCII 文件名**（历史中文路径改写时可暂保留；新建 / 另存必须英文）
 - 「实用工具」新文未使用 `tools_` 前缀（勿写成 `tools-` 或无前缀）
+- 「Cursor」新文未使用 `cursor_` 前缀（勿写成 `cursor-` 或无前缀；历史如 `cursor.md` / `cursor-mcp-*.md` 改写时可暂保留）
 - 把参考文献 / 出处文混进「站点 / 入口」，或散落在正文中段（应集中在文末 `## 参考文献`）
 - 自行发明另一套 README 列表格式
 - 未更新索引就宣称「已上架」
