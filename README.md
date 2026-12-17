@@ -13,6 +13,7 @@
 	<li><a href="./2026/12/tools_caniuse.md">2026-12 · 实用工具 · caniuse</a></li>
 	<li><a href="./2026/12/tools_image-compress.md">2026-12 · 实用工具 · 图片在线压缩</a></li>
 	<li><a href="./2026/11/cursor-mcp-github.md">2026-11 · Cursor MCP 实战：以 GitHub 为例打通所有 MCP</a></li>
+	<li><a href="./2026/03/tools_better-comments-todo-tree.md">2026-03 · 实用工具 · Better Comments / Todo Tree</a></li>
 	<li><a href="./2025/03/tools_turbo-console-log.md">2025-03 · 实用工具 · Turbo Console Log</a></li>
 	<li><a href="./2024/12/cursor.md">2024-12 · Cursor User Rules：设置中文回复</a></li>
 	<li><a href="./2024/09/mobile.md">2024-09 · 移动端适配（tailwindcss / clsx）</a></li>
