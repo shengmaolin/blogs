@@ -76,6 +76,7 @@ blog-write/
 - Filename: **English** lowercase + hyphens (e.g. `npm-npx.md`); body title may be Chinese
 - “Practical tools” series: must start with `tools_` (e.g. `tools_caniuse.md`)
 - Image links: `./assets/xxx.jpg`
+- References: when citing external write-ups, put them in a final `## 参考文献` section; keep official/install links under “站点”
 
 ## Image compression
 
