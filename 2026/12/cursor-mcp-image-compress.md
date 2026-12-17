@@ -95,7 +95,7 @@ Key 勿提交进仓库；对话里暴露过则去开发者页轮换。
 ## 四、博客侧：判定 → 压缩 → 标记
 
 细则在仓库 skill：`.cursor/skills/blog-write/references/image-compress.md`。  
-标记文件：`image-compress-manifest.json`（相对路径 → 压后 `sha256` 等）。
+标记文件：`.cursor/skills/blog-write/state/image-compress-manifest.json`（相对路径 → 压后 `sha256` 等）。
 
 | 情况 | 动作 |
 |------|------|

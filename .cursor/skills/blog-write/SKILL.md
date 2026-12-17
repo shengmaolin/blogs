@@ -56,7 +56,7 @@ description: >-
 
 ## 3.1 配图压缩（出现图片时必做）
 
-详细规则：[references/image-compress.md](references/image-compress.md)。标记文件：[references/image-compress-manifest.json](references/image-compress-manifest.json)。
+详细规则：[references/image-compress.md](references/image-compress.md)。标记文件：[state/image-compress-manifest.json](state/image-compress-manifest.json)。
 
 流程摘要：
 

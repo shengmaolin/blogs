@@ -16,7 +16,7 @@
 
 路径（相对仓库根）：
 
-`.cursor/skills/blog-write/references/image-compress-manifest.json`
+`.cursor/skills/blog-write/state/image-compress-manifest.json`
 
 结构：
 
