@@ -32,7 +32,7 @@ MCP（Model Context Protocol）让 Agent 通过标准化协议调用外部工具
       "command": "npx",
       "args": ["-y", "mcp-server"],
       "env": {
-        "API_KEY": "value"
+        "API_KEY": "YOUR_TOKEN"
       }
     }
   }
