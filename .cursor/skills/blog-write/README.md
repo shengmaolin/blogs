@@ -7,7 +7,7 @@
 
 End-to-end **personal blog writing** skill: pick genre → draft from template → save under `YYYY/MM/` → compress images → sync the root README index.
 
-Step-by-step Agent instructions live in [SKILL.md](SKILL.md). This file is for humans: scope, layout, and conventions.
+Step-by-step Agent instructions live in [SKILL.md](SKILL.md). This file only documents scope boundaries and directory conventions.
 
 ## When to use
 

@@ -7,7 +7,7 @@
 
 **Root README index** skill for this personal blog: keep the repo-root `README.md` article list in reverse chronological order, with a uniform `YYYY-MM · title` line, synced on add / move / delete.
 
-Step-by-step Agent instructions live in [SKILL.md](SKILL.md). This file is for humans: scope, layout, and conventions.
+Step-by-step Agent instructions live in [SKILL.md](SKILL.md). This file only documents scope boundaries and directory conventions.
 
 ## When to use
 
