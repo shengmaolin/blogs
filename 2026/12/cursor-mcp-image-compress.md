@@ -1,6 +1,6 @@
 # Cursor MCP 实战：图片压缩——选型、排错、Skill 固化
 
-把 TinyPNG 接到 Cursor 的 MCP，再写进 `blog-write`：落盘配图时自动判定、压缩、打标记。通用 MCP 配置见 [Cursor IDE 通过 MCP 访问 GitHub](../11/cursor-mcp-github.md)；在线压图站点另见 [实用工具 · 图片在线压缩](./tools_image-compress.md)。
+把 TinyPNG 接到 Cursor 的 MCP，再写进 `blog-write`：落盘配图时自动判定、压缩、打标记。通用 MCP 配置见 [Cursor MCP 实战：以 GitHub 为例打通所有 MCP](../11/cursor-mcp-github.md)；在线压图站点另见 [实用工具 · 图片在线压缩](./tools_image-compress.md)。
 
 ## 一、按场景选 MCP
 

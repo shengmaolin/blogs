@@ -27,7 +27,7 @@ description: >-
 示例：
 
 ```html
-<li><a href="./2026/11/cursor-mcp-github.md">2026-11 · Cursor IDE 通过 MCP 访问 GitHub（适用所有 MCP）</a></li>
+<li><a href="./2026/11/cursor-mcp-github.md">2026-11 · Cursor MCP 实战：以 GitHub 为例打通所有 MCP</a></li>
 ```
 
 ## 收录范围

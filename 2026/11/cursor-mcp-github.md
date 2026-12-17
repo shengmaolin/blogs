@@ -1,4 +1,4 @@
-# Cursor IDE 通过 MCP 访问 GitHub
+# Cursor MCP 实战：以 GitHub 为例打通所有 MCP
 
 以 GitHub 为实例，说明如何在 Cursor 里接入 MCP；文中的配置位置、接入方式与鉴权套路，**适用于所有 MCP**。
 
