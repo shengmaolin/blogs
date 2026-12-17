@@ -7,6 +7,7 @@
 > **——来自《高效演讲》改编**
 
 <ol>
+	<li><a href="./2026/12/npm-npx.md">2026-12 · npm 与 npx：差别与常用场景</a></li>
 	<li><a href="./2026/12/cursor-mcp-image-compress.md">2026-12 · Cursor MCP 实战：图片压缩——选型、排错、Skill 固化</a></li>
 	<li><a href="./2026/12/tools_pixabay.md">2026-12 · 实用工具 · pixabay</a></li>
 	<li><a href="./2026/12/tools_caniuse.md">2026-12 · 实用工具 · caniuse</a></li>
