@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "images": {
+    "2026/11/GitHub Get Tokens.png": {
+      "sha256": "c1bac59aaa95ba2032bef832bf2c8c5e1f1e9d0c7ec041177587c23da55dfa36",
+      "bytes_before": 234453,
+      "bytes_after": 53959,
+      "compressed_at": "2026-12-17T16:47:38+08:00",
+      "tool": "image-tools/compress_local_image"
+    },
+    "2019/10/react-router.png": {
+      "sha256": "fe137d8b7d24a1a3ecf0e964d181f829a28c4b5b123fcc797989411e24d58ec5",
+      "bytes_before": 111157,
+      "bytes_after": 45540,
+      "compressed_at": "2026-12-17T16:47:38+08:00",
+      "tool": "image-tools/compress_local_image"
+    },
+    "2018/03/React生命周期.jpg": {
+      "sha256": "87b7bede36fce9fc6bdad1d073043990b31b575ff127e827e98767b0bf1b0e23",
+      "bytes_before": 80252,
+      "bytes_after": 40328,
+      "compressed_at": "2026-12-17T16:47:38+08:00",
+      "tool": "image-tools/compress_local_image"
+    },
+    "2021/01/nrm-ls.png": {
+      "sha256": "c8344cbdc3dc536aa995809c194bc51a981a910ac331451c70c2efec3be87620",
+      "bytes_before": 70235,
+      "bytes_after": 14918,
+      "compressed_at": "2026-12-17T16:47:38+08:00",
+      "tool": "image-tools/compress_local_image"
+    },
+    "2021/01/nrm-test.png": {
+      "sha256": "cf77d450994fa2b43e6928dae10165f2df55bd52b22a78d6e31f4e4bddcfb8f8",
+      "bytes_before": 43763,
+      "bytes_after": 12046,
+      "compressed_at": "2026-12-17T16:47:38+08:00",
+      "tool": "image-tools/compress_local_image"
+    },
+    "2024/12/WX20261217-151602@2x.png": {
+      "sha256": "3cc3be1033b6973426e31eaa2f8c502c5d2f6e2561910f1e94c1325c2d4d2788",
+      "bytes_before": 28370,
+      "bytes_after": 26444,
+      "compressed_at": "2026-12-17T16:47:38+08:00",
+      "tool": "image-tools/compress_local_image"
+    },
+    "2024/12/1734330117533.jpg": {
+      "sha256": "93d3e0a7a137c5cbc8df97d5ff92465c099e4651d6e95ede7b49fa60ae370d0a",
+      "bytes_before": 16345,
+      "bytes_after": 15743,
+      "compressed_at": "2026-12-17T16:47:38+08:00",
+      "tool": "image-tools/compress_local_image"
+    },
+    "2024/12/1734329823809.jpg": {
+      "sha256": "bf499169382e32df9a6acb664b47f9f39a78086d87ada0f56b48639cddc476e3",
+      "bytes_before": 9328,
+      "bytes_after": 9261,
+      "compressed_at": "2026-12-17T16:47:38+08:00",
+      "tool": "image-tools/compress_local_image"
+    }
+  }
+}

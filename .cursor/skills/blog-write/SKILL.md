@@ -1,13 +1,14 @@
 ---
 name: blog-write
 description: >-
-  个人博客全流程：判断文体、按模板起草、资源落盘到 YYYY/MM/、同步 README 索引。
-  在用户要求写博客、新增/改写文章、起草笔记、整理资源汇总时使用。
+  个人博客全流程：判断文体、按模板起草、资源落盘到 YYYY/MM/、配图经 MCP image-tools 压缩并标记、同步 README 索引。
+  在用户要求写博客、新增/改写文章、起草笔记、整理资源汇总，或处理博客配图压缩时使用。
 ---
 
 # 写博客（全流程）
 
 正文与路径由本 skill 负责；README `<ol>` 索引规则只读并遵循 [blog-readme](../blog-readme/SKILL.md)，勿在此重复或冲突定义。
+配图压缩细则见 [references/image-compress.md](references/image-compress.md)。
 
 ## 操作清单
 
@@ -15,6 +16,7 @@ description: >-
 - [ ] 确认文体与 YYYY-MM（不明则问用户）
 - [ ] 按 references/templates.md 选模板并起草
 - [ ] 图片放入同文目录 assets/（若有）
+- [ ] 对配图做压缩判定：已标记且内容未变则跳过；否则经 MCP image-tools 压缩并写入 manifest
 - [ ] 写入 YYYY/MM/
 - [ ] 按 blog-readme 更新索引并自检倒序 / 死链 / 引言未改
 ```
@@ -52,6 +54,24 @@ description: >-
 - 配图：相对路径，如 `./assets/xxx.jpg`；目录与文章同级 `YYYY/MM/assets/`；资源文件名同样用英文
 - 改写已有文章：默认原地更新；移动/改名后必须立刻改 README 的 `href` 与 `YYYY-MM`
 
+## 3.1 配图压缩（出现图片时必做）
+
+详细规则：[references/image-compress.md](references/image-compress.md)。标记文件：[references/image-compress-manifest.json](references/image-compress-manifest.json)。
+
+流程摘要：
+
+1. **收集**本批涉及的仓库内图片路径（新建、替换、移入）
+2. **判定**（对每张）：
+   - 命中跳过范围（第三方资源树等）→ 跳过
+   - manifest 中有记录，且当前文件 `sha256` 与记录一致 → **已压缩，跳过**
+   - 无记录，或 `sha256` 变化（图片已更新）→ **需压缩**
+3. **执行**（blog-write 落盘配图时直接做；全库批量须先列出并等用户确认）：
+   - 调用 MCP **image-tools** → `compress_local_image`（`imagePath` / `outputPath` 同为绝对路径，原地覆盖，不改扩展名）
+   - 成功后写回 manifest：`sha256`（压后）、`bytes_before` / `bytes_after`、`compressed_at`、`tool`
+4. **禁止**：未确认全库批量压缩；压成功却不更新 manifest；改格式却不改正文链接
+
+用户只要「查看哪些未压缩」时：只跑判定并汇报，**不要**调用压缩。
+
 ## 4. 上架索引
 
 写完或移动后：
@@ -68,3 +88,4 @@ description: >-
 - 「实用工具」新文未使用 `tools_` 前缀（勿写成 `tools-` 或无前缀）
 - 自行发明另一套 README 列表格式
 - 未更新索引就宣称「已上架」
+- 未走 3.1 判定就宣称配图「已压缩」；或全库批量压缩未经用户确认
