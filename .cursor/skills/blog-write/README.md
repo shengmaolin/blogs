@@ -1,14 +1,23 @@
-# blog-write
+<!-- Header -->
+<p align="right">
+  <b>English</b> · <a href="./README.zh-CN.md">中文</a>
+</p>
+
+<h1 align="center"><strong>blog-write</strong></h1>
 
 End-to-end **personal blog writing** skill: pick genre → draft from template → save under `YYYY/MM/` → compress images → sync the root README index.
 
-Step-by-step Agent instructions live in [SKILL.md](SKILL.md). This file is for humans: scope, layout, and conventions. Chinese: [README.zh-CN.md](README.zh-CN.md).
+Step-by-step Agent instructions live in [SKILL.md](SKILL.md). This file is for humans: scope, layout, and conventions.
 
 ## When to use
 
-- New posts / rewrites / draft notes
-- Resource roundup articles
-- Blog image compression (per-post save, or list uncompressed assets)
+- New posts, rewrites, or turning rough drafts into publishable notes
+- Tech cheatsheets: steps, config, commands, troubleshooting (e.g. npm / MCP / Git)
+- Essays / reflections: short takes, comparison tables, opinion sketches
+- Resource roundups: themed link lists / inventories
+- “Practical tools” short posts (filename must use the `tools_` prefix)
+- Add or replace article images; compress on save, or list uncompressed assets
+- After move / rename, update paths and sync the root README index
 
 For index-only edits (no body changes), use [blog-readme](../blog-readme/SKILL.md).
 

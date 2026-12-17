@@ -1,14 +1,23 @@
-# blog-write
+<!-- Header -->
+<p align="right">
+  <a href="./README.md">English</a> · <b>中文</b>
+</p>
+
+<h1 align="center"><strong>blog-write</strong></h1>
 
 个人博客**写作全流程** skill：文体判断 → 模板起草 → 落盘 `YYYY/MM/` → 配图压缩 → 同步根目录 README 索引。
 
-面向 Agent 的逐步指令见 [SKILL.md](SKILL.md)；本文件供人读，说明职责边界与目录约定。英文：[README.md](README.md)。
+面向 Agent 的逐步指令见 [SKILL.md](SKILL.md)；本文件供人读，说明职责边界与目录约定。
 
 ## 何时用
 
-- 写新文 / 改写旧文 / 起草笔记
-- 整理资源汇总类文章
-- 处理博客配图压缩（单篇落盘或查询未压缩清单）
+- 写新文、改写旧文、把零散草稿整理成可上架笔记
+- 技术速查：步骤、配置、命令、排错（如 npm / MCP / Git）
+- 随笔 / 思考：立意短文、对照表、观点梳理
+- 资源汇总：按主题分组的链接 / 清单
+- 「实用工具」系列短文（文件名需 `tools_` 前缀）
+- 给文章补配图、换图，或落盘时自动压缩 / 查询未压缩清单
+- 移动 / 改名文章后，一并改路径并同步根目录索引
 
 只改索引、不动正文时，用 [blog-readme](../blog-readme/SKILL.md)。
 
