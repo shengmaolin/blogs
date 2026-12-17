@@ -11,7 +11,7 @@
 	<li><a href="./2026/12/tools_caniuse.md">2026-12 · 实用工具 · caniuse</a></li>
 	<li><a href="./2026/12/tools_image-compress.md">2026-12 · 实用工具 · 图片在线压缩</a></li>
 	<li><a href="./2026/11/cursor-mcp-github.md">2026-11 · Cursor IDE 通过 MCP 访问 GitHub（适用所有 MCP）</a></li>
-	<li><a href="./2024/12/cursor.md">2024-12 · Cursor / Codeium Chat 插件使用</a></li>
+	<li><a href="./2024/12/cursor.md">2024-12 · Cursor User Rules：设置中文回复</a></li>
 	<li><a href="./2024/09/mobile.md">2024-09 · 移动端适配（tailwindcss / clsx）</a></li>
 	<li><a href="./2024/09/viewport.md">2024-09 · 关于移动端 flexible 适配「iPad」和「iPad Pro」</a></li>
 	<li><a href="./2024/09/markdowEditor.md">2024-09 · Markdown Editor 速查</a></li>

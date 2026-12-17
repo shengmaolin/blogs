@@ -1,4 +1,4 @@
-# Cursor / Codeium Chat
+# Cursor User Rules：设置中文回复
 
 ### 2026-12 · Cursor 内置对话：User Rules（推荐）
 
