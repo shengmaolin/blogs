@@ -9,6 +9,8 @@ description: >-
 
 维护根目录 `README.md` 作为博客目录页。先读现有 `README.md`，再改；勿重写引言。
 
+根目录 `<ol>` 同时是个人主页 [shengmaolin/shengmaolin](https://github.com/shengmaolin/shengmaolin)「最新文章」的同步源；索引更新并推送后，由主页仓库拉取前 5 篇。
+
 ## 页面结构（必须保持）
 
 1. 标题：`# 个人博客`，后接空行
