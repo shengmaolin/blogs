@@ -100,8 +100,9 @@ npx --ignore-existing <pkg>
 <br>
 
 ---
+>**手留余香，静候相逢**
 
-浏览至此，谢谢你把这篇读完。 -- **手留余香，静候相逢**
+浏览至此，谢谢你把这篇读完。
 
 若它曾帮你省下一点时间、理清一点思路，欢迎给 [shengmaolin/blogs](https://github.com/shengmaolin/blogs) 点个 Star，并 [Follow @shengmaolin](https://github.com/shengmaolin)。你留下的是一点回声，我收下的是继续写下去的陪伴。
 
