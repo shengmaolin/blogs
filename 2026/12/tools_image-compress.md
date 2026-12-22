@@ -21,3 +21,17 @@
 限制以各站当前说明为准，付费档会提高额度。
 
 上传前注意：敏感或未公开的图，优先本地工具；公开素材再走在线站。
+
+<br>
+<br>
+
+---
+
+浏览至此，谢谢你把这篇读完。 -- **手留余香，静候相逢**
+
+若它曾帮你省下一点时间、理清一点思路，欢迎给 [shengmaolin/blogs](https://github.com/shengmaolin/blogs) 点个 Star，并 [Follow @shengmaolin](https://github.com/shengmaolin)。你留下的是一点回声，我收下的是继续写下去的陪伴。
+
+Thank you for reading this far.
+
+If these lines saved you a little time or made something clearer, a Star on [shengmaolin/blogs](https://github.com/shengmaolin/blogs) and a Follow for [@shengmaolin](https://github.com/shengmaolin) would be welcome. What you leave is a small echo; what I receive is company to keep writing.
+

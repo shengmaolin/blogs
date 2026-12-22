@@ -47,3 +47,17 @@
 - [Can I email](https://www.caniemail.com/) — 邮件客户端里的 HTML / CSS 支持
 - [Accessibility Support](https://a11ysupport.io/) — 辅助技术对无障碍特性的支持
 - [Can I Webview](https://caniwebview.com/) — 各端 WebView 能力与限制
+
+<br>
+<br>
+
+---
+
+浏览至此，谢谢你把这篇读完。 -- **手留余香，静候相逢**
+
+若它曾帮你省下一点时间、理清一点思路，欢迎给 [shengmaolin/blogs](https://github.com/shengmaolin/blogs) 点个 Star，并 [Follow @shengmaolin](https://github.com/shengmaolin)。你留下的是一点回声，我收下的是继续写下去的陪伴。
+
+Thank you for reading this far.
+
+If these lines saved you a little time or made something clearer, a Star on [shengmaolin/blogs](https://github.com/shengmaolin/blogs) and a Follow for [@shengmaolin](https://github.com/shengmaolin) would be welcome. What you leave is a small echo; what I receive is company to keep writing.
+

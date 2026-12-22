@@ -157,3 +157,17 @@ compress_local_image
 - TinyPNG 免费额度有限；批量失败应停，勿假装已压却不写 manifest
 - 默认不改 `outputFormat`，避免正文相对路径失效
 - 敏感未公开图优先本地工具；公开素材再走在线 API
+
+<br>
+<br>
+
+---
+
+浏览至此，谢谢你把这篇读完。 -- **手留余香，静候相逢**
+
+若它曾帮你省下一点时间、理清一点思路，欢迎给 [shengmaolin/blogs](https://github.com/shengmaolin/blogs) 点个 Star，并 [Follow @shengmaolin](https://github.com/shengmaolin)。你留下的是一点回声，我收下的是继续写下去的陪伴。
+
+Thank you for reading this far.
+
+If these lines saved you a little time or made something clearer, a Star on [shengmaolin/blogs](https://github.com/shengmaolin/blogs) and a Follow for [@shengmaolin](https://github.com/shengmaolin) would be welcome. What you leave is a small echo; what I receive is company to keep writing.
+
