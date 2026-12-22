@@ -5,7 +5,7 @@
 
 <h1 align="center"><strong>blog-write</strong></h1>
 
-End-to-end **personal blog writing** skill: pick genre → draft from template → save under `YYYY/MM/` → compress images → sync the root README index.
+End-to-end **personal blog writing** skill: pick genre → draft from template → append page footer → save under `YYYY/MM/` → compress images → sync the root README index.
 
 Step-by-step Agent instructions live in [SKILL.md](SKILL.md). This file only documents scope boundaries and directory conventions.
 
@@ -58,6 +58,7 @@ blog-write/
 │   ├── template-tech-cheatsheet.md
 │   ├── template-essay.md
 │   ├── template-resources.md
+│   ├── footer.md             # Canonical page footer (zh + en)
 │   └── image-compress.md     # Image compression rules
 └── state/
     └── image-compress-manifest.json   # Compressed-image markers (committed)
@@ -66,7 +67,7 @@ blog-write/
 ## Flow overview
 
 1. **Confirm genre & month**: tech cheatsheet / essay / resource roundup; ask if `YYYY-MM` is unclear
-2. **Draft from template**: see `references/templates.md`
+2. **Draft from template**: see `references/templates.md`; append the page footer from `references/footer.md` at the very end
 3. **Save**: `YYYY/MM/<english-filename>.md`; images under sibling `assets/`
 4. **Compress images** (when present): per `references/image-compress.md` → MCP `image-tools` → write manifest
 5. **Publish index**: update root `README.md` via blog-readme; check reverse order / dead links / intro untouched
@@ -78,7 +79,8 @@ blog-write/
 - “Practical tools” series: must start with `tools_` (e.g. `tools_caniuse.md`)
 - “Cursor” series: must start with `cursor_` (e.g. `cursor_mcp-image-compress.md`)
 - Image links: `./assets/xxx.jpg`
-- References: when citing external write-ups, put them in a final `## 参考文献` section; keep official/install links under “站点”
+- References: when citing external write-ups, put them in `## 参考文献` immediately before the page footer; keep official/install links under “站点”
+- Page footer: every new post ends with the bilingual block in `references/footer.md` (Star + Follow)
 
 ## Image compression
 
@@ -97,5 +99,6 @@ blog-write/
 ## Maintenance
 
 - Writing flow / naming / bans → edit `SKILL.md`
+- Page footer copy or Star/Follow URLs → edit `references/footer.md`
 - Compression algorithm or skip scope → edit `references/image-compress.md`
 - Index list style → edit blog-readme; do not duplicate here

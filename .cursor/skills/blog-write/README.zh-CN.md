@@ -5,7 +5,7 @@
 
 <h1 align="center"><strong>blog-write</strong></h1>
 
-个人博客**写作全流程** skill：文体判断 → 模板起草 → 落盘 `YYYY/MM/` → 配图压缩 → 同步根目录 README 索引。
+个人博客**写作全流程** skill：文体判断 → 模板起草 → 文末追加页脚 → 落盘 `YYYY/MM/` → 配图压缩 → 同步根目录 README 索引。
 
 面向 Agent 的逐步指令见 [SKILL.md](SKILL.md)；本文件仅供说明职责边界与目录约定。
 
@@ -58,6 +58,7 @@ blog-write/
 │   ├── template-tech-cheatsheet.md
 │   ├── template-essay.md
 │   ├── template-resources.md
+│   ├── footer.md             # 文末页脚正文块（中英）
 │   └── image-compress.md     # 配图压缩细则
 └── state/
     └── image-compress-manifest.json   # 已压缩图片标记（随仓库提交）
@@ -66,7 +67,7 @@ blog-write/
 ## 流程概览
 
 1. **确认文体与月份**：技术速查 / 随笔 / 资源汇总；`YYYY-MM` 不明则问用户
-2. **按模板起草**：见 `references/templates.md`
+2. **按模板起草**：见 `references/templates.md`；全文最底部原样追加页脚 `references/footer.md`
 3. **落盘**：`YYYY/MM/英文文件名.md`；配图进同级 `assets/`
 4. **配图压缩**（有图时）：按 `references/image-compress.md` 判定 → MCP `image-tools` → 写回 manifest
 5. **上架索引**：按 blog-readme 更新根 `README.md`，自检倒序 / 死链 / 引言未改
@@ -78,7 +79,8 @@ blog-write/
 - 「实用工具」系列：必须以 `tools_` 开头（如 `tools_caniuse.md`）
 - 「Cursor」系列：必须以 `cursor_` 开头（如 `cursor_mcp-image-compress.md`）
 - 配图相对路径：`./assets/xxx.jpg`
-- 参考文献：有出处时用文末 `## 参考文献`；官网 / 安装页放「站点」，勿混放
+- 参考文献：有出处时用 `## 参考文献`，放在页脚之前；官网 / 安装页放「站点」，勿混放
+- 页脚：每篇新文最底部粘贴 `references/footer.md` 中英正文块（Star + Follow）
 
 ## 配图压缩
 
@@ -97,5 +99,6 @@ blog-write/
 ## 维护提示
 
 - 改写作流程 / 命名 / 禁止项 → 改 `SKILL.md`
+- 改页脚文案或 Star / Follow 链接 → 改 `references/footer.md`
 - 改压缩算法或跳过范围 → 改 `references/image-compress.md`
 - 改索引列表样式 → 改 blog-readme，勿在本 skill 重复定义
