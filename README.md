@@ -14,8 +14,8 @@
 	<li><a href="./2026/12/tools_caniuse.md">2026-12 · 实用工具 · caniuse</a></li>
 	<li><a href="./2026/12/tools_image-compress.md">2026-12 · 实用工具 · 图片在线压缩</a></li>
 	<li><a href="./2026/11/cursor_mcp-github.md">2026-11 · Cursor MCP 实战：以 GitHub 为例打通所有 MCP</a></li>
-	<li><a href="./2026/04/clean-local-cache.md">2026-04 · 清理本地缓存</a></li>
-	<li><a href="./2026/03/npm-version.md">2026-03 · 版本号升级命令</a></li>
+	<li><a href="./2026/04/clean-local-cache.md">2026-04 · 清理包管理器缓存：npm / pnpm / yarn</a></li>
+	<li><a href="./2026/03/npm-version.md">2026-03 · 用 npm version 升级版本号</a></li>
 	<li><a href="./2026/03/tools_better-comments-todo-tree.md">2026-03 · 实用工具 · Better Comments / Todo Tree</a></li>
 	<li><a href="./2025/09/frontend-log-sensors-sentry-middleware.md">2025-09 · 前端日志实战：日报图 + 异常告警</a></li>
 	<li><a href="./2025/03/tools_turbo-console-log.md">2025-03 · 实用工具 · Turbo Console Log</a></li>

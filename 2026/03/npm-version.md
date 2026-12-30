@@ -1,4 +1,4 @@
-# 版本号升级命令
+# 用 npm version 升级版本号
 
 改 `package.json` 里的 `version`，手改容易漏 `package-lock.json`，也容易和 git tag 对不上。`npm version` 一次改版本、写回文件；在 git 仓库且工作区干净时，还会自动打 commit 和 tag。
 
