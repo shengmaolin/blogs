@@ -20,13 +20,13 @@
 - 给文章补配图、换图，或落盘时自动压缩 / 查询未压缩清单
 - 移动 / 改名文章后，一并改路径并同步根目录索引
 
-只改索引、不动正文时，用 [blog-readme](../blog-readme/SKILL.md)。
+> 只改索引、不动正文时，用 **[blog-readme](../blog-readme/SKILL.md)**。
 
 ## 效果演示
 
 ![](./WX20261217-175045@2x.png)
 
-对 Agent 说一句需求，跑完后仓库里大致是这样：
+对 Agent 说一句需求即可；跑完后仓库里大致是这样：
 
 | 你怎么说 | 落盘 | 索引里长这样 |
 |----------|------|----------------|
@@ -34,7 +34,15 @@
 | 记一下 Cursor 图片压缩 MCP | [`2026/12/cursor_mcp-image-compress.md`](../../../2026/12/cursor_mcp-image-compress.md) | `2026-12 · Cursor MCP 实战：图片压缩——…` |
 | 实用工具：caniuse | [`2026/12/tools_caniuse.md`](../../../2026/12/tools_caniuse.md) | `2026-12 · 实用工具 · caniuse` |
 
-有配图时还会：压进 `assets/` → 更新 `state/image-compress-manifest.json` → 再按 blog-readme 插进根目录 README 的 `<ol>` 顶部。
+![](./WX20261230-161515@2x.png)
+
+也可以挂上 skill、贴草稿并指定月份。Agent 会判断文体、按模板起草、落盘，再同步索引：
+
+| 你怎么说 | 落盘 | 索引里长这样 |
+|----------|------|----------------|
+| `/blog-write` 写篇分享 blog，时间：2026/03；【分享】版本号升级命令（附 `npm version` 对照表与 alpha / beta） | [`2026/03/npm-version.md`](../../../2026/03/npm-version.md) | `2026-03 · 版本号升级命令` |
+
+有配图时还会：压进 `assets/` → 更新 `state/image-compress-manifest.json` → 再按 blog-readme 规则，把条目按时间倒序插入根目录 README 的 `<ol>`。
 
 ## 与 blog-readme 的分工
 

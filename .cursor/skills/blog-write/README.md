@@ -20,7 +20,7 @@ Step-by-step Agent instructions live in [SKILL.md](SKILL.md). This file only doc
 - Add or replace article images; compress on save, or list uncompressed assets
 - After move / rename, update paths and sync the root README index
 
-For index-only edits (no body changes), use [blog-readme](../blog-readme/SKILL.md).
+> For index-only edits (no body changes), use **[blog-readme](../blog-readme/SKILL.md)**.
 
 ## Demo
 
@@ -33,6 +33,14 @@ Ask the Agent in one line; after a run the repo looks roughly like this:
 | Write about npm vs npx | [`2026/12/npm-npx.md`](../../../2026/12/npm-npx.md) | `2026-12 · npm 与 npx：差别与常用场景` |
 | Note Cursor image-compress MCP | [`2026/12/cursor_mcp-image-compress.md`](../../../2026/12/cursor_mcp-image-compress.md) | `2026-12 · Cursor MCP 实战：图片压缩——…` |
 | Practical tools: caniuse | [`2026/12/tools_caniuse.md`](../../../2026/12/tools_caniuse.md) | `2026-12 · 实用工具 · caniuse` |
+
+![](./WX20261230-161515@2x.png)
+
+You can also attach the skill, paste a draft, and name the month. The Agent picks the genre, drafts from the template, saves the file, and syncs the index:
+
+| You say | Saved as | Index line |
+|---------|----------|------------|
+| `/blog-write` share post, time: 2026/03; version-bump commands (with an `npm version` table plus alpha / beta) | [`2026/03/npm-version.md`](../../../2026/03/npm-version.md) | `2026-03 · 版本号升级命令` |
 
 With images it also: compresses into `assets/` → updates `state/image-compress-manifest.json` → inserts into the root README `<ol>` (via blog-readme rules).
 

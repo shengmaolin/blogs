@@ -17,7 +17,7 @@ Step-by-step Agent instructions live in [SKILL.md](SKILL.md). This file only doc
 - Tidy the blog tree: fill gaps, drop duplicate copies, verify reverse order
 - User mentions “blog index”, “article list”, or “update the README catalog”
 
-For writing body text, templates, or image compression, use [blog-write](../blog-write/SKILL.md) (it updates the index using this skill’s rules when done).
+> For writing body text, templates, or image compression, use **[blog-write](../blog-write/SKILL.md)** (it updates the index using this skill’s rules when done).
 
 ## Demo
 
@@ -25,7 +25,7 @@ Target file: [repo-root README.md](../../../README.md). Fixed page shape: title 
 
 | You say | What happens in the index |
 |---------|---------------------------|
-| Add npm-npx to the README | Insert `2026-12 · npm 与 npx：…` at the top of `<ol>` |
+| Add npm-npx to the README | Insert `2026-12 · npm 与 npx：…` in reverse-chronological order |
 | Move a post from `2024/09/` to `2026/12/` | Update that `href` and `YYYY-MM`, then re-place it for reverse order |
 | Delete a post / drop a duplicate entry | Remove the matching `<li>`; leave the rest ordered |
 

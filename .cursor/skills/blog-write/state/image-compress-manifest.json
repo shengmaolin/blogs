@@ -56,6 +56,20 @@
       "bytes_after": 9261,
       "compressed_at": "2026-12-17T16:47:38+08:00",
       "tool": "image-tools/compress_local_image"
+    },
+    ".cursor/skills/blog-write/WX20261230-161515@2x.png": {
+      "sha256": "a386668a41c590b33c7434b86dd4af0f2814216c49589a2d1d557d07a84e1103",
+      "bytes_before": 816645,
+      "bytes_after": 196105,
+      "compressed_at": "2026-12-30T16:19:00+08:00",
+      "tool": "image-tools/compress_local_image"
+    },
+    ".cursor/skills/blog-write/WX20261217-175045@2x.png": {
+      "sha256": "a42cf252a27e100a44b065513d5f987a1190cf7ceed0093269c4fb81ebca42bb",
+      "bytes_before": 878415,
+      "bytes_after": 218377,
+      "compressed_at": "2026-12-30T16:20:25+08:00",
+      "tool": "image-tools/compress_local_image"
     }
   }
 }
